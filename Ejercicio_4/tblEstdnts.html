@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Tabla de estudiantes </title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="./tblEstdnts.css">
+  <script type="module" src="./tblEstdnts.js" defer></script>
+</head>
+<!-- ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| -->  
+<body class="h-screen p-[20px]">
+
+<div id="app">
+  <h2 class="font-bold text-[28px]">Listado de Estudiantes</h2>
+  <table id="tabla-estudiantes">
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>Edad</th>
+        <th>Promedio</th>
+      </tr>
+    </thead>
+    <tbody id="cuerpo-tabla"></tbody>
+  </table>
+  <br>
+  <button id="btn-actualizar" 
+  class="bg-gray-800 text-[white] px-[10px] rounded-[6px] cursor-pointer">
+    Actualizar las Notas y la edad de Ana 
+  </button>
+</div>
+
+
+</body>
+</html>  
